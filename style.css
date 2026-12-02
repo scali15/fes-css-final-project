@@ -524,11 +524,6 @@ button {
 /* ██████████████████████████████████████████████████████████████████████ */
 /* ██████████████████████████████████████████████████████████████████████ */
 /* ###  PRICING START ### */
-
-
-/* ### PRICING END ### */
-/* ██████████████████████████████████████████████████████████████████████ */
-/* ██████████████████████████████████████████████████████████████████████ */
 #pricing .row {
   display: flex;
   flex-direction: column;
@@ -558,6 +553,8 @@ button {
   border-right: 2px solid rgb(229, 231, 235);
   position: relative;
   z-index: 1;
+  border-bottom-left-radius: 0.5em;
+  border-bottom-right-radius: 0.5em;
 }
 .plan__stripe {
   position: absolute;
@@ -620,6 +617,7 @@ button {
 .plan__price {
   font-size: 48px;
   margin: 4px 0;
+  letter-spacing: 2px;
 }
 
 .plan:nth-child(odd) .plan__subtitle {
@@ -692,3 +690,8 @@ button {
   color: #f7fafc;
   background: linear-gradient( 115deg, rgb(245, 101, 101) 0%, rgb(254, 178, 178) 100% );
 }
+
+/* ### PRICING END ### */
+/* ██████████████████████████████████████████████████████████████████████ */
+/* ██████████████████████████████████████████████████████████████████████ */
+/* ### {blank} START ### */
