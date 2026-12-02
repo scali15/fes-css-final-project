@@ -23,6 +23,10 @@ section {
   padding: 0 32px;
 }
 
+button {
+  cursor: pointer;
+  border: none;
+}
 .container {
   padding: 96px 0;
   border: solid 2px orange;
@@ -519,4 +523,172 @@ section {
 /* ### VALUES END ### */
 /* ██████████████████████████████████████████████████████████████████████ */
 /* ██████████████████████████████████████████████████████████████████████ */
-/* ###  {blank} START ### */
+/* ###  PRICING START ### */
+
+
+/* ### PRICING END ### */
+/* ██████████████████████████████████████████████████████████████████████ */
+/* ██████████████████████████████████████████████████████████████████████ */
+#pricing .row {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#pricing .section__para {
+  max-width: 576px;
+  text-align: center;
+}
+
+.plans {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  margin-top:4em;
+  gap:1em;
+
+}
+
+.plan {
+  width: 32%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-left: 2px solid rgb(229, 231, 235);
+  border-right: 2px solid rgb(229, 231, 235);
+  position: relative;
+  z-index: 1;
+}
+.plan__stripe {
+  position: absolute;
+  height: 64px;
+  top: -8px;
+  left: 0;
+  right: 0;
+  border-radius: 0.5em;
+  z-index: -1;
+}
+
+.plan__header {
+  background-color: white;
+  width: 100%;
+}
+
+.plan:nth-child(2) .plan__header {
+  background-color: transparent;
+  width: 100%;
+}
+
+.plan:nth-child(2) {
+  margin: 0 2em;
+  background: linear-gradient( 135deg, rgb(76, 81, 191) 0%, rgb(102, 126, 234) 100% );
+  border-top-left-radius: 0.5em;
+  border-top-right-radius: 0.5em;
+  padding-top: 8px;
+}
+.plan:nth-child(odd) {
+  margin-top:8px;
+}
+
+.plan__body{
+  border-top: 2px solid rgb(229, 231, 235);
+  border-bottom: 2px solid rgb(229, 231, 235);
+  width: 100%;
+}
+.plan:nth-child(2) .plan__body {
+  border-top: 2px solid rgb(102, 126, 234);
+  border-bottom: 2px solid rgb(102, 126, 234);
+}
+
+.plan:nth-child(odd) .plan__title, .plan:nth-child(odd) .plan__price, .plan:nth-child(odd) .plan__subtitle {
+    color: #1a202c;
+}
+
+.plan__title, .plan__price, .plan__subtitle {
+  font-weight: bold;
+  line-height: 1.625;
+  color: white;
+  text-align: center;
+}
+
+.plan__title {
+  font-size: 20px;
+  text-transform: uppercase;
+}
+
+
+.plan__price {
+  font-size: 48px;
+  margin: 4px 0;
+}
+
+.plan:nth-child(odd) .plan__subtitle {
+    color: #a0aec0;
+}
+.plan__subtitle {
+  font-size: 16px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.plan:nth-child(even) .plan__list--title, .plan:nth-child(even) .plan__list--entry {
+  color: white;
+}
+.plan__list--title {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: 0.025em;
+  color: #1a202c;
+  text-align: center;
+}
+
+.plan__list--entry {
+  text-align: center;
+  margin-top: 20px;
+  font-weight: 500;
+  color: #718096;
+  font-size: 16px;
+  line-height: 1.5;
+  list-style-type: none;
+}
+
+.plan__section {
+  padding: 2em 32px;
+}
+
+.cta__btn {
+  text-transform: uppercase;
+  text-align: center;
+  padding: 16px 32px;
+  border-radius: 64px;
+  font-weight: bold;
+  font-size: 0.875rem;
+  letter-spacing: 0.05em;
+  width: 100%;
+  border-color: transparent;
+  transition: all 300ms ease;
+}
+.cta__btn:hover {
+  transform: translate(1px, -1px);
+  box-shadow: rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 20px 25px -5px, rgba(0, 0, 0, 0.04) 0px 10px 10px -5px;
+}
+.plan__footer {
+  padding: 32px 96px;
+  width: 100%;
+}
+
+.plan:nth-child(1) .cta__btn, .plan:nth-child(1) .plan__stripe{
+  color: #f7fafc;
+  background: linear-gradient( 115deg, rgb(56, 178, 172) 0%, rgb(129, 230, 217) 100% );
+}
+
+.plan:nth-child(2) .cta__btn{
+  color: #6415ff;
+  background-color: #f7fafc;
+}
+
+.plan:nth-child(3) .cta__btn, .plan:nth-child(3) .plan__stripe{
+  color: #f7fafc;
+  background: linear-gradient( 115deg, rgb(245, 101, 101) 0%, rgb(254, 178, 178) 100% );
+}
