@@ -1,4 +1,6 @@
 purple: #6415ff
+darker purple: #5011cc;
 light grey: #7c8ba1;
 
 extra light gray: #e5e7eb
+social link button filling light gray: #cbd5e0

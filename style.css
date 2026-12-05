@@ -16,7 +16,7 @@ p {
 
 nav {
   width: 100%;
-  padding-top: 32px;
+  padding: 32px 32px 0 32px;
 }
 
 section {
@@ -27,6 +27,7 @@ button {
   cursor: pointer;
   border: none;
 }
+
 .container {
   padding: 96px 0;
   border: solid 2px orange;
@@ -79,6 +80,40 @@ button {
   letter-spacing: 0.6px;
 }
 
+/* ██████████████████████████████████████████████████████████████████████ */
+/* # BURGER MENU # */
+.burger {
+  display: none;
+}
+.menu--open {
+  max-height: 100vh;
+  overflow-y: hidden;
+}
+.menu__backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 378px;
+  margin: 24px 16px;
+  padding: 32px;
+  background-color: #fff;
+  border: 1px solid rgb(229, 231, 235);
+  border-radius: 8px;
+  z-index: 4;
+  transform: translateX(300%);
+  transition: all 300ms ease;
+  visibility: hidden;
+  opacity: 0;
+}
+.menu--open .menu__backdrop {
+  visibility: visible;
+  opacity: 1;
+  transform: translateX(0);
+}
+/* # BURGER MENU END # */
+/* ██████████████████████████████████████████████████████████████████████ */
+
 .nav__links {
   display: flex;
   align-items: center;
@@ -110,7 +145,7 @@ button {
 .nav__link--signup {
   padding: 12px 32px;
   margin: 2px 0 0 0;
-  border-radius: 9999px;
+  border-radius: 500px;
   color: #fff;
   background-color: #6415ff;
   line-height: 1.5;
@@ -123,24 +158,23 @@ button {
   color: white;
 }
 
-/* ### LANDING AND NAVBAR END ###*/
-/* ██████████████████████████████████████████████████████████████████████ */
-/* ██████████████████████████████████████████████████████████████████████ */
-/* ### HEADER SECTION START ### */
 
-.row--horizontal {
+/* ### NAVBAR END ###*/
+/* ██████████████████████████████████████████████████████████████████████ */
+/* ██████████████████████████████████████████████████████████████████████ */
+/* ### LANDING SECTION START ### */
+
+#landing .row {
   display: flex;
   flex-direction: row;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
 }
 
 .header__description {
   width: 40%;
   display: flex;
   flex-direction: column;
-  justify-content: space-around;
+
+  border: cyan 1px solid;
 }
 
 .header__title {
@@ -207,7 +241,8 @@ button {
   width: 60%;
 }
 .header__img {
-  width: 100%;
+  width:100%;
+  max-width: 512px;
 }
 /* ### HEADER SECTION END */
 /* ██████████████████████████████████████████████████████████████████████ */
@@ -274,9 +309,12 @@ button {
   border: solid 1px #e5e7eb;
   border-radius: 50%;
 }
-.card__img--wrapper svg {
-  color: #6415ff;
+
+.card__img--wrapper path {
+  color: #6415ff;;
 }
+
+
 
 .card__text {
     margin-top: 8px;
@@ -371,7 +409,7 @@ button {
 }
 
 .steps__img--wrapper {
-  border: solid pink 1px;
+  /* border: solid pink 1px; */
   position: relative;
   z-index: 2;
   display: flex;
@@ -395,7 +433,7 @@ button {
   flex-direction: column;
   padding: 32px 0 32px 64px;
 
-  border: solid pink 1px;
+  /* border: solid pink 1px; */
 }
 
 .step {
@@ -449,7 +487,7 @@ button {
 }
 .values__container {
   width: 100%;
-  border: cyan solid 1px;
+  /* border: cyan solid 1px; */
   display: flex;
 }
 .values__img--wrapper, .values__description {
@@ -457,7 +495,7 @@ button {
 }
 
 .values__description {
-  border: pink solid 1px;
+  /* border: pink solid 1px; */
   display: flex;
   flex-direction: column;
   align-self: start;
@@ -546,11 +584,13 @@ button {
 
 .plan {
   width: 32%;
+  max-width: 24rem;
   display: flex;
   flex-direction: column;
   align-items: center;
   border-left: 2px solid rgb(229, 231, 235);
   border-right: 2px solid rgb(229, 231, 235);
+  border-bottom: 2px solid rgb(229, 231, 235);
   position: relative;
   z-index: 1;
   border-bottom-left-radius: 0.5em;
@@ -800,4 +840,371 @@ button {
 /* ### TESTIMONIALS END ### */
 /* ██████████████████████████████████████████████████████████████████████ */
 /* ██████████████████████████████████████████████████████████████████████ */
-/* ### ___ START ### */
+/* ### START (lol) START ### */
+#start .row {
+  background-color: rgb(100, 21, 255);
+  padding: 96px 80px;
+  display: flex;
+  align-items: center;
+  border-radius: 8px;
+
+  position: relative;
+  z-index: -1;
+  overflow: hidden;
+}
+
+.start__title {
+  color: #f7fafc;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.start__title__div {
+  width: 50%;
+  padding: 0 0 0 80px;
+
+  position: relative;
+  z-index: 2;
+}
+
+.start__buttons {
+  width: 50%;
+  display: flex;
+  justify-content: center;
+  margin-left:48px;
+
+  position: relative;
+  z-index: 2;
+}
+#start .cta__btn {
+  text-transform: none;
+  font-size: 16px;
+  background: transparent;
+  color: white;
+  padding: 22px 40px;
+  width: auto;
+}
+#start .cta__btn:nth-child(1) {
+  background: #f56565;
+  box-shadow: rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 10px 15px -3px, rgba(0, 0, 0, 0.05) 0px 4px 6px -2px;
+  margin-right: 32px;
+  transition: all 300ms ease;
+}
+#start .cta__btn:nth-child(2) {
+  border: 1px solid rgb(160, 174, 192);
+  transition: all 300ms ease;
+  border-color: rgb(160, 174, 192);
+}
+#start .cta__btn:hover:nth-child(1) {
+  background-color: rgba(229, 62, 62);
+}
+#start .cta__btn:hover:nth-child(2) {
+  background-color: rgba(247, 250, 252);
+}
+
+.start__blob--1, .start__blob--2 {
+  width: 320px;
+  height: 320px;
+  border-radius: 50%;
+  background-color: #5011cc;
+  opacity: 60%;
+
+}
+.start__blob--1 {
+  position: absolute;
+  z-index: 1;
+  left:-75px;
+  bottom: -140px;
+}
+
+.start__blob--2 {
+  position: absolute;
+  z-index: 1;
+  right:-90px;
+  top:-260px;
+  
+}
+/* ### START END ### */
+/* ██████████████████████████████████████████████████████████████████████ */
+/* ██████████████████████████████████████████████████████████████████████ */
+/* ### FOOTER START ### */
+#footer {
+  background: #6415ff;
+  position: relative;
+  overflow: hidden;
+  z-index: -0;
+}
+
+#footer .row {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  z-index: 1;
+
+}
+
+.footer__top {
+  display: flex;
+  justify-content: space-between;
+}
+.footer__div {
+  display: flex;
+  flex-direction: column;
+  /* border: orange solid 1px; */
+}
+.footer__div:nth-child(5){
+  justify-content: flex-end;
+}
+.links__header {
+  color:white;
+  font-size: 16px;
+}
+.footer__links {
+  list-style: none;
+  margin-top: 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+}
+
+.footer__link {
+  color: white;
+  margin-top: 12px;
+  cursor: pointer;
+  font-size: 14px;
+  width: fit-content;
+  line-height: 1.5;
+  transition: all 300ms ease;
+  position: relative;
+}
+.footer__link::after {
+  content: "";
+  left:0;
+  bottom:-4px;
+  position: absolute;
+  width: 101%;
+  height: 1px;
+  background-color: white;
+  opacity: 0;
+  transition: opacity 350ms ease;
+}
+.footer__link:nth-child(odd)::after{
+  height: 3px;
+}
+.footer__link:hover::after {
+  opacity: 1;
+}
+
+.footer__divider {
+  width: 100%;
+  height: 2px;
+  margin: 64px 0;
+  background: rgb(116, 44, 255);
+}
+
+.footer__bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  /* border: red solid 2px; */
+}
+
+#footer .nav__logo--text {
+  color: white;
+  font-size: 20px;
+  letter-spacing: 0.035em;
+}
+#footer .nav__logo--img {
+  width: 32px;
+}
+
+.copyright {
+  color: #cbd5e0;
+  font-weight: 500;
+}
+
+.social__icons {
+  display: flex;
+}
+.social__link {
+  margin-left: 16px;
+  width:32px;
+  height:32px;
+  padding:8px;
+  border-radius: 50%;
+  background-color: white;
+  cursor: pointer;
+  transition: ease 300ms all;
+}
+.social__link:hover {
+  background-color: #cbd5e0;
+}
+/* using that fun filter generator over at https://codepen.io/sosuke/pen/Pjoqqp again, even tho now i know you can just go into the svg file directly to change color, but hey i just like to stay flexible lol */
+.social__icon {
+  filter: brightness(0) saturate(100%) invert(20%) sepia(12%) saturate(2929%) hue-rotate(176deg) brightness(97%) contrast(89%);
+}
+
+.footer__deco--1, .footer__deco--2 {
+  position: absolute;
+  width: 320px;
+  height: 320px;
+  border-radius: 300%;
+  background-color: rgb(80, 17, 204);
+  opacity: 50%;
+}
+.footer__deco--1{
+  top: -140px;
+  left: -100px;
+}
+.footer__deco--2{
+  bottom: -200px;
+  right: -120px;
+}
+/* ### FOOTER END ### */
+/* ██████████████████████████████████████████████████████████████████████ */
+
+/* ██████████████████████████████████████████████████████████████████████ */
+/* ##### DEVICE SIZE RESPONSIVENESS SECTION START ##### */
+/* ### LAPTOP WIDTH (1024px) START */
+@media (max-width: 1024px) {
+  /* general stuff */
+  .row {
+    max-width: 1024px;
+  }
+  .nav__links {
+    display: none;
+  }
+  .burger {
+    display: inline-block;
+    width: 24px;
+    height: 60px;
+    background-color: transparent;
+  }
+
+  .section__title {
+    font-size: 36px;
+  }
+  .section__para {
+    font-size: 16px;
+  }
+
+  /* landing */
+  #landing .row {
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+  }
+  .header__description, .header__img--wrapper, .header__customers {
+    width: 100%;
+    max-width: 512px;
+    margin: 0 auto;
+  }
+  .header__description {
+    align-items: center;
+    text-align: center;
+  }
+  .header__title {
+    font-size: 30px;
+  }
+  .header__description--para {
+    margin: 20px 0;
+    text-align: center;
+  }
+  .header__customers {
+    padding-right: 0;
+  }
+  .header__customers--title {
+    margin-top: 48px;
+    margin-bottom: 16px;
+  }
+
+
+  /*  features */
+  .card--wrapper {
+    width: calc(100% / 2);
+  }
+  .card {
+    padding: 32px 8px;
+    margin: 0 16px;
+  }
+  .features {
+    max-width: 768px;
+  }
+
+  /* quality */
+  /* actually looks aight */
+
+  /* steps */
+  /* also looks fine */
+
+  /* values */
+  .values__img--wrapper {
+    display: flex;
+    align-items: center;
+  }
+  .values {
+    flex-direction: column;
+    max-width: 20rem;
+    margin-bottom: 40px;
+  }
+
+  /* pricing */
+  #pricing .section__title {
+    font-size: 48px;
+  }
+  .plans {
+    flex-direction: column;
+    align-items: center;
+    gap: 64px;
+  }
+  .plan {
+    margin-right: 0px;
+    width: 100%;
+  }
+
+  /* testimonials */
+  /* looks aight */
+
+  /* start section (get started)*/
+  #start .row {
+    flex-direction: column;
+    gap: 28px;
+  }
+  .start__title__div {
+    padding: 0;
+    width: 100%;
+    max-width: 512px;
+  }
+  .start__title {
+    text-align: center;
+    margin-left: 0;
+  }
+  .start__buttons {
+    margin-left:0;
+    width: 100%
+  }
+  #start .cta__btn {
+    padding: 16px 32px;
+  }
+  
+}
+/* ### LAPTOP WIDTH (1024px) END */
+/* ██████████████████████████████████████████████████████████████████████ */
+/* ### TABLET WIDTH (768 px) START ### */
+@media (max-width: 768px) {
+  
+  
+
+}
+/* ### TABLET WIDTH (768 px) END ### */
+/* ██████████████████████████████████████████████████████████████████████ */
+/* ### PHONE WIDTH (480 px) START ### */
+@media (max-width: 480px) {
+  
+
+  
+}
+/* ### PHONE WIDTH (480 px) END ### */
+/* ##### DEVICE SIZE RESPONSIVENESS SECTION END ##### */
+/* ██████████████████████████████████████████████████████████████████████ */

@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>FES CSS Module Final Project</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
     <script src="https://kit.fontawesome.com/b98f778a29.js" crossorigin="anonymous"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -12,57 +13,56 @@
   </head>
   <body>
     <!-- ################################ -->
-    <!-- LANDING -->
-    <section id="landing">
-      <nav>
-        <div class="row nav__row">
-          <div class="nav__logo">
-            <img src="./assets/treact-logo.svg" class="nav__logo--img" alt="treact logo">
-            <div class="nav__logo--text">Treact</div>
-          </div>
-          <div class="nav__links">
-            <a href="#" class="nav__link">About</a>
-            <a href="#" class="nav__link">Blog</a>
-            <a href="#" class="nav__link">Pricing</a>
-            <a href="#" class="nav__link">Contact Us</a>
-            <div class="nav__link--container">
-              <a href="#" class="nav__link nav__link--login">Login</a>
-              <a href="#" class="nav__link nav__link--signup">Sign Up</a>
-            </div>
+    <!-- ### NAV BAR START ### -->
+    <nav>
+      <div class="row nav__row">
+        <div class="nav__logo">
+          <img src="./assets/treact-logo.svg" class="nav__logo--img" alt="treact logo">
+          <div class="nav__logo--text">Treact</div>
+        </div>
+        <div class="nav__links">
+          <a href="#" class="nav__link">About</a>
+          <a href="#" class="nav__link">Blog</a>
+          <a href="#" class="nav__link">Pricing</a>
+          <a href="#" class="nav__link">Contact Us</a>
+          <div class="nav__link--container">
+            <a href="#" class="nav__link nav__link--login">Login</a>
+            <a href="#" class="nav__link nav__link--signup">Sign Up</a>
           </div>
         </div>
-      </nav>
-      <!-- TODO: Come back and do responsive design hamburger menu -->
-
-      <!-- ################################# -->
-      <!-- HEADER SECTION  -->
-      <header>
-        <div class="container">
-          <div class="row row--horizontal">
-            <div class="header__description">
-              <h1 class="header__title">
-                Beautiful React Templates <span class="purple">for you.</span>
-              </h1>
-              <p class="header__description--para">Our templates are easy to setup, understand and customize. Fully modular components with a variety of pages and components.</p>
-              <div class="header__email">
-                <input type="email" placeholder="Your E-mail Address" class="header__email--input"></input> 
-                <button class="header__email--btn">Get Started</button>
-              </div>
-              <p class="header__customers--title">OUR TRUSTED CUSTOMERS</p>
-              <img src="./assets/customers-logo-strip.png" alt="customers logo strip" class="header__customers">
-            </div>
-            <div class="header__img--wrapper">
-              <img src="./assets/winter_designer.svg" alt="girl at computer desk with winter coat on coat rack" class="header__img">
-            </div>
-          </div>
-        </div>
-      </header>
-    </section>
-    <!-- END OF LANDING AND HEADER -->
+        <button class="burger" onclick="openMenu()"><img src="./assets/bars-solid-full.svg" alt="burger"></button>
+        <div class="menu__backdrop"></div>
+      </div>
+    </nav>
+    <!-- ### NAV BAR END ### -->
     <!-- ################################ -->
-    <!-- MAIN -->
+    <!-- LANDING SECTION START -->
+    <section id="landing">
+      <div class="container">
+        <div class="row">
+          <div class="header__description">
+            <h1 class="header__title">
+              Beautiful React Templates <span class="purple">for you.</span>
+            </h1>
+            <p class="header__description--para">Our templates are easy to setup, understand and customize. Fully modular components with a variety of pages and components.</p>
+            <div class="header__email">
+              <input type="email" placeholder="Your E-mail Address" class="header__email--input"></input> 
+              <button class="header__email--btn">Get Started</button>
+            </div>
+            <p class="header__customers--title">OUR TRUSTED CUSTOMERS</p>
+            <img src="./assets/customers-logo-strip.png" alt="customers logo strip" class="header__customers">
+          </div>
+          <div class="header__img--wrapper">
+            <img src="./assets/winter_designer.svg" alt="girl at computer desk with winter coat on coat rack" class="header__img">
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- LANDING SECTION END -->
+    <!-- ################################ -->
+    <!-- MAIN START -->
     <main>
-      <!-- ########## FEATURES ########## -->
+      <!-- ### FEATURE SECTION START ### -->
       <section id="features">
         <div class="container">
           <div class="row__narrow">
@@ -392,14 +392,103 @@
           </div>
         </div>
       </section>
-      <!-- ################################ -->
       <!-- ### TESTIMONIALS SECTION END ### -->
-
+      <!-- ################################ -->
+      <!-- ### START SECTION START ### -->
+      <section id="start">
+        <div class="container">
+          <div class="row">
+            <div class="start__title__div">
+              <h2 class="start__title">Developers all over the world are happily using Treact.</h2>
+            </div>
+            <div class="start__buttons">
+              <button class="cta__btn">Get Started</button>
+              <button class="cta__btn">Contact Us</button>
+            </div>
+            <div class="start__blob--1"></div>
+            <div class="start__blob--2"></div>
+          </div>
+        </div>
+      </section>
     </main>
+    <!-- ### MAIN END ### -->
     <!-- ################################ -->
-    <!-- FOOTER -->
+    <!-- ### FOOTER START ### -->
     <footer>
-      
+      <section id="footer">
+        <div class="footer__deco--1"></div>
+        <div class="footer__deco--2"></div>
+        <div class="container">
+          <div class="row">
+            <div class="footer__top">
+              <div class="footer__div">
+                <h3 class="links__header">MAIN</h3>
+                <ol class="footer__links">
+                  <li class="footer__link">Blog</li>
+                  <li class="footer__link">FAQs</li>
+                  <li class="footer__link">Support</li>
+                  <li class="footer__link">About Us</li>
+                </ol>
+              </div>
+              <div class="footer__div">
+                <h3 class="links__header">PRODUCT</h3>
+                <ol class="footer__links">
+                  <li class="footer__link">Log In</li>
+                  <li class="footer__link">Personal</li>
+                  <li class="footer__link">Business</li>
+                  <li class="footer__link">Team</li>
+                </ol>
+              </div>
+              <div class="footer__div">
+                <h3 class="links__header">PRESS</h3>
+                <ol class="footer__links">
+                  <li class="footer__link">Logos</li>
+                  <li class="footer__link">Events</li>
+                  <li class="footer__link">Stories</li>
+                  <li class="footer__link">Office</li>
+                </ol>
+              </div>
+              <div class="footer__div">
+                <h3 class="links__header">TEAM</h3>
+                <ol class="footer__links">
+                  <li class="footer__link">Career</li>
+                  <li class="footer__link">Founders</li>
+                  <li class="footer__link">Culture</li>
+                  <li class="footer__link">Onboarding</li>
+                </ol>
+              </div>
+              <div class="footer__div">
+                <h3 class="links__header">LEGAL</h3>
+                <ol class="footer__links">
+                  <li class="footer__link">GDPR</li>
+                  <li class="footer__link">Privacy Policy</li>
+                  <li class="footer__link">Terms of Service</li>
+                  <li class="footer__link">Disclaimer</li>
+                </ol>
+              </div>
+            </div>
+            <div class="footer__divider"></div>
+            <div class="footer__bottom">
+              <div class="nav__logo">
+                <img src="./assets/treact-logo-inverted.svg" class="nav__logo--img" alt="treact logo">
+                <div class="nav__logo--text">Treact Inc.</div>
+              </div>
+              <div class="copyright">© 2018 Treact Inc. All Rights Reserved.</div>
+              <div class="social__icons">
+                <a class="social__link">
+                  <img class="social__icon" src="./assets/facebook-f-brands-solid-full.svg" alt="facebook logo">  
+                </a>
+                <a class="social__link">
+                  <img class="social__icon" src="./assets/twitter-brands-solid-full.svg" alt="twitter icon">
+                </a>
+                <a class="social__link">
+                  <img class="social__icon" src="./assets/youtube-brands-solid-full.svg" alt="youtube icon">
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
     </footer>
   </body>
 </html>
