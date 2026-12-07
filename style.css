@@ -888,7 +888,7 @@ button {
   border-radius: 8px;
 
   position: relative;
-  z-index: -1;
+  z-index: 1;
   overflow: hidden;
 }
 
@@ -914,7 +914,7 @@ button {
   margin-left:48px;
 
   position: relative;
-  z-index: 2;
+  z-index: 4;
 }
 #start .cta__btn {
   text-transform: none;
